@@ -1,0 +1,27 @@
+# =============================================================================
+# Backend dependencies — Progressive Climate Explorer
+# Python 3.13 compatible versions (pre-built wheels available)
+# Install with:  pip install -r requirements.txt
+# =============================================================================
+
+# Web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.6
+
+# ERA5 download
+cdsapi>=0.7.2
+
+# Scientific data processing (Python 3.13 compatible)
+xarray>=2024.9.0
+netCDF4>=1.7.2           # requires: brew install hdf5 netcdf
+numpy>=2.0.0             # 2.x has Python 3.13 wheels
+pandas>=2.2.3
+scipy>=1.14.1
+pyarrow>=18.0.0          # 18+ has Python 3.13 wheels
+
+# Settings & validation
+pydantic-settings>=2.5.2
+
+# CORS / utilities
+python-dotenv>=1.0.1
+setuptools>=70.0.0       # provides pkg_resources (needed by some build tools)
